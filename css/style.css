@@ -192,7 +192,7 @@ ol, ul { padding: 0; list-style: none; }
 }
 .hero::before {
   content: ""; position: absolute; inset: 0; opacity: 0.2;
-  background: url("../img/texture.png") repeat;
+  background: url("../img/texture.webp") repeat;
   pointer-events: none;
 }
 .hero > * { position: relative; }
