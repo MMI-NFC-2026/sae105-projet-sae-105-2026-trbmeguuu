@@ -471,3 +471,8 @@ li:nth-child(4n+4) > .repere { background: var(--encre); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Images des repères de la frise */
+.repere-image { margin-top: 24px; }
+.repere-image img { width: 100%; max-height: 320px; object-fit: contain; background: rgba(243, 240, 232, 0.12); }
+.repere-image figcaption { margin-top: 8px; font-family: var(--police-mono); font-size: 11px; letter-spacing: 0.04em; }
