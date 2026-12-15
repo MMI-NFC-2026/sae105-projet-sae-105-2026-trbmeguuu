@@ -1,0 +1,78 @@
+<svg width="403" height="208" viewBox="0 0 403 208" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="403" height="208" fill="#1E1E1E"/>
+<g id="ARTICLE1">
+<rect width="393" height="5414.65" transform="translate(0 -827.533)" fill="#111018"/>
+<g id="Application" clip-path="url(#clip0_0_1)">
+<g id="Page article">
+<rect width="402.488" height="4452.93" transform="translate(0 -827.533)" fill="#F3F0E8"/>
+<g id="Illustration &#195;&#169;ditoriale / Du geste &#195;&#160; l&#226;&#128;&#153;&#195;&#169;cran">
+<g id="Du geste &#195;&#160; l&#226;&#128;&#153;&#195;&#169;cran" clip-path="url(#clip1_0_1)">
+<rect width="353" height="176" transform="translate(20 16)" fill="#18132E"/>
+<g id="Illustration vectorielle">
+<g id="Frame" clip-path="url(#clip2_0_1)">
+<g id="background">
+<path id="Vector" d="M373 16H20V192H373V16Z" fill="#19142E"/>
+</g>
+<g id="diagram-guides">
+<path id="Vector_2" opacity="0.38" d="M48 55V46H66M327 46H345V55M48 153V162H66M327 162H345V153" stroke-width="0.7" stroke="#9D88FF"/>
+<path id="Vector_3" opacity="0.3" d="M58 162H163M238 162H335" stroke-width="0.7" stroke="#9D88FF"/>
+</g>
+<g id="crt-stand">
+<path id="Vector_4" d="M95 136H126L129 151H92L95 136Z" fill="#9D88FF" stroke-width="1.2" stroke="#19142E"/>
+<path id="Vector_5" d="M88 150H133L139 156H82L88 150Z" fill="#F4EFDE" stroke-width="1.2" stroke="#19142E"/>
+</g>
+<g id="crt-cabinet">
+<path id="Vector_6" d="M65 65L77 58H152C158 58 161 61 161 67V127C161 131.667 158.667 135 154 137L146 141L65 65Z" fill="#9D88FF" stroke-linejoin="round" stroke="#F4EFDE"/>
+<path id="Vector_7" d="M63 65H143C148.333 65 151 67.6667 151 73V134C151 138.667 148.333 141 143 141H63C58.3333 141 56 138.667 56 134V73C56 67.6667 58.3333 65 63 65Z" fill="#F4EFDE" stroke-width="1.2" stroke="#19142E"/>
+<path id="Vector_8" d="M69 74H130C134.667 74 137 76.3333 137 81V122C137 126.667 134.667 129 130 129H69C65 129 63 126.667 63 122V81C63 76.3333 65 74 69 74Z" fill="#19142E"/>
+<path id="Vector_9" d="M74 79C90.6667 77 107.667 77 125 79C129 79.6667 131 82 131 86V117C131 121 129 123.333 125 124C107.667 125.333 90.6667 125.333 74 124C70.6667 123.333 69 121 69 117V86C69 82 70.6667 79.6667 74 79Z" fill="#FAED4D"/>
+<path id="Vector_10" opacity="0.45" d="M100 81V85M100 89V93M100 97V101M100 105V109M100 113V117M100 121V123" stroke="#19142E"/>
+<path id="Vector_11" d="M77 93V107M123 104V118" stroke-width="3" stroke="#19142E"/>
+<path id="Vector_12" d="M113 94H109V98H113V94Z" fill="#19142E"/>
+<path id="Vector_13" d="M143 121.5C144.381 121.5 145.5 120.381 145.5 119C145.5 117.619 144.381 116.5 143 116.5C141.619 116.5 140.5 117.619 140.5 119C140.5 120.381 141.619 121.5 143 121.5Z" fill="#19142E"/>
+<path id="Vector_14" d="M143 130.6C143.884 130.6 144.6 129.884 144.6 129C144.6 128.116 143.884 127.4 143 127.4C142.116 127.4 141.4 128.116 141.4 129C141.4 129.884 142.116 130.6 143 130.6Z" fill="#FAED4D" stroke-width="0.6" stroke="#19142E"/>
+<path id="Vector_15" d="M140 80H145M140 84H145M140 88H145" stroke-width="0.8" stroke="#19142E"/>
+<path id="Vector_16" opacity="0.65" d="M155 71V88M158 69V86" stroke-width="0.8" stroke="#19142E"/>
+</g>
+<g id="signal-trail">
+<path id="Vector_17" d="M170 104C170.017 104 170.034 104 170.051 104M231 104C230.984 104 230.967 104 230.951 104M175.853 104.956C175.884 104.966 175.914 104.977 175.945 104.988M181.055 107.896C181.081 107.917 181.106 107.937 181.132 107.957M185.465 111.965C185.488 111.988 185.512 112.012 185.535 112.035M189.868 116.043C189.894 116.063 189.919 116.083 189.945 116.104M195.055 119.012C195.086 119.023 195.116 119.034 195.147 119.044M200.949 120C200.966 120 200.983 120 201 120C201.016 120 201.033 120 201.049 120M206.705 119.13C206.736 119.12 206.766 119.11 206.796 119.1M211.891 116.5C211.917 116.481 211.943 116.463 211.969 116.445M216.352 112.743C216.376 112.721 216.399 112.699 216.422 112.677M220.577 108.712C220.601 108.691 220.625 108.67 220.648 108.648M225.322 105.344C225.351 105.329 225.38 105.315 225.408 105.301" stroke-width="2.3" stroke-linecap="round" stroke="#FAED4D"/>
+</g>
+<g id="visor-strap">
+<path id="Vector_18" d="M251 89.0001C253 65.0001 270 56.0001 295 59.0001C319 61.0001 332 73.0001 331 97.0001" stroke-width="7" stroke-linecap="round" stroke="#9D88FF"/>
+<path id="Vector_19" opacity="0.65" d="M252 80.0002C260 60.0002 277 57.0002 295 60.0002C310 61.0002 321 67.0002 327 77.0002" stroke-width="0.8" stroke="#F4EFDE"/>
+<path id="Vector_20" d="M238 92L251 87V118L239 115L238 92Z" fill="#19142E" stroke-width="1.2" stroke="#9D88FF"/>
+<path id="Vector_21" d="M327 89L337 94V114L328 120L327 89Z" fill="#9D88FF"/>
+</g>
+<g id="visor-lens">
+<path id="Vector_22" d="M248 79.0001C273 74.0001 307 77.0001 329 89.0001L328 115C327 126 317 133 307 132L296 129L288 118L280 127C272 132 258 128 250 123C244 119 241 112 242 103L243 86.0001C243 82.6668 244.667 80.3335 248 79.0001Z" fill="#9D88FF" fill-opacity="0.22" stroke-width="1.4" stroke-linejoin="round" stroke="#9D88FF"/>
+<path id="Vector_23" d="M248 79.0001C273 74.0001 307 77.0001 329 89.0001L328 99.0001C300 86.0001 270 83.0001 242 93.0001L243 86.0001C243 82.6668 244.667 80.3335 248 79.0001Z" fill="#9D88FF" fill-opacity="0.4"/>
+<path id="Vector_24" d="M258 88L272 86L260 125L252 121L258 88Z" fill="#9D88FF" fill-opacity="0.16"/>
+<path id="Vector_25" d="M277 87H283L273 124L267 125L277 87Z" fill="#F4EFDE" fill-opacity="0.13"/>
+<path id="Vector_26" d="M249 85.0001C271 80.0001 300 83.0001 319 91.0001" stroke-linecap="round" stroke="#F4EFDE"/>
+<path id="Vector_27" d="M249 105C248 115 252 120 262 122M302 124C312 128 321 122 321 113" stroke-width="0.8" stroke="#9D88FF"/>
+<path id="Vector_28" d="M310 100L318 103" stroke-width="1.4" stroke-linecap="round" stroke="#FAED4D"/>
+<path id="Vector_29" d="M323 106.3C323.718 106.3 324.3 105.718 324.3 105C324.3 104.282 323.718 103.7 323 103.7C322.282 103.7 321.7 104.282 321.7 105C321.7 105.718 322.282 106.3 323 106.3Z" fill="#FAED4D"/>
+</g>
+<g id="visor-diagram">
+<path id="Vector_30" opacity="0.6" d="M291 138V150H318" stroke-width="0.7" stroke="#9D88FF"/>
+<path id="Vector_31" d="M321 152.5C322.381 152.5 323.5 151.381 323.5 150C323.5 148.619 322.381 147.5 321 147.5C319.619 147.5 318.5 148.619 318.5 150C318.5 151.381 319.619 152.5 321 152.5Z" fill="#19142E" stroke-width="0.7" stroke="#9D88FF"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_1">
+<rect width="402.488" height="5414.65" fill="white" transform="translate(0 -827.533)"/>
+</clipPath>
+<clipPath id="clip1_0_1">
+<rect width="353" height="176" fill="white" transform="translate(20 16)"/>
+</clipPath>
+<clipPath id="clip2_0_1">
+<rect width="353" height="176" fill="white" transform="translate(20 16)"/>
+</clipPath>
+</defs>
+</svg>
