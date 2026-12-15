@@ -375,7 +375,7 @@ ol, ul { padding: 0; list-style: none; }
 li:nth-child(4n+2) > .repere { background: var(--orange); color: var(--encre); }
 li:nth-child(4n+3) > .repere { background: var(--rose); }
 li:nth-child(4n+4) > .repere { background: var(--encre); }
-.repere h3 { margin-block: 16px 12px; font-weight: 500; font-size: 18px; line-height: 1.2; }
+.repere h2, .repere h3 { margin-block: 16px 12px; font-weight: 500; font-size: 18px; line-height: 1.2; }
 .repere p { font-size: 15px; }
 .repere-date {
   display: inline-flex; align-items: center; gap: 8px; padding: 4px 8px;
@@ -388,7 +388,7 @@ li:nth-child(4n+4) > .repere { background: var(--encre); }
 .frise::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 1px; background: var(--encre); }
 .frise li + li { margin-top: 40px; }
 .frise .repere { margin-top: 12px; padding: 32px 24px; }
-.frise .repere h3 { font-size: 23px; }
+.frise .repere h2 { font-size: 23px; }
 .frise details { margin-top: 24px; padding-top: 16px; border-top: 1px solid rgba(243, 240, 232, 0.4); }
 .frise summary {
   display: flex; justify-content: space-between; cursor: pointer; list-style: none;
