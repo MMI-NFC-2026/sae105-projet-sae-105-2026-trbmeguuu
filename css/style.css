@@ -143,6 +143,7 @@ ol, ul { padding: 0; list-style: none; }
 }
 
 .bouton-menu {
+  padding: 0; border: 0; background: none; cursor: pointer;
   position: relative; display: block; width: 48px; height: 48px;
   color: var(--color-cream);
 }
@@ -153,16 +154,16 @@ ol, ul { padding: 0; list-style: none; }
 .bouton-menu span:last-child { top: 27px; }
 .entete--sombre .bouton-menu { color: var(--texte); }
 
-/* Le menu s'ouvre grâce à l'ancre #menu (:target), sans JavaScript */
+/* Le menu est un popover (TP 3) : le bouton l'ouvre et le ferme, sans JavaScript */
 .menu {
-  display: none;
-  position: fixed; inset: 0; z-index: 50; overflow-y: auto;
+  position: fixed; inset: 0;
+  width: auto; height: auto; max-width: none; max-height: none; margin: 0; border: 0; z-index: 50; overflow-y: auto;
   padding: var(--space-96) var(--marge) var(--space-40);
   background: var(--accent); color: var(--color-cream);
 }
-.menu:target { display: block; }
 
 .fermer-menu {
+  padding: 0; border: 0; background: none; color: inherit; font-family: inherit; cursor: pointer;
   position: absolute; top: 28px; right: 28px;
   font-size: 2rem; line-height: 1; text-decoration: none;
 }

@@ -13,11 +13,11 @@
 
   <header class="entete">
     <a class="logo" href="index.html"><img src="img/logo.svg" alt="Evo GamePlay — retour à l’accueil" width="64" height="63"></a>
-    <a class="bouton-menu" href="#menu" aria-label="Ouvrir le menu"><span></span><span></span></a>
+    <button class="bouton-menu" type="button" popovertarget="menu" aria-label="Ouvrir le menu"><span></span><span></span></button>
   </header>
 
-  <nav class="menu" id="menu" aria-label="Menu principal">
-    <a class="fermer-menu" href="#" aria-label="Fermer le menu">×</a>
+  <nav class="menu" id="menu" popover aria-label="Menu principal">
+    <button class="fermer-menu" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu">×</button>
     <details open>
       <summary>Contenus principaux</summary>
       <ol>
