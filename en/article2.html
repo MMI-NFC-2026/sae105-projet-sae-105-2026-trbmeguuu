@@ -7,6 +7,7 @@
   <meta name="description" content="Gamepad, keyboard and mouse, touch, motion or VR: our time has not chosen one interface. It makes them coexist.">
   <link rel="alternate" hreflang="fr" href="../article2.html">
   <link rel="stylesheet" href="../css/style.css">
+  <script type="module" src="../js/script.js"></script>
 </head>
 <body>
   <a class="lien-evitement" href="#contenu">Skip to content</a>
@@ -92,7 +93,7 @@
           <h2 id="titre-carrousel">How game controls evolved</h2>
           <p class="mono" aria-hidden="true">← Swipe to explore →</p>
         </div>
-        <ol>
+        <ol tabindex="0" aria-label="Timeline landmarks">
           <li><div class="repere"><p class="repere-date">01 / 1958</p><h3>Tennis for Two</h3><p>One button and one dial already form a complete loop between gesture and image.</p></div></li>
           <li><div class="repere"><p class="repere-date">02 / 1972—1976</p><h3>Pong</h3><p>A rotary control proves that an interface understood in seconds can captivate.</p></div></li>
           <li><div class="repere"><p class="repere-date">03 / 1972—1983</p><h3>From dial to joystick</h3><p>Arcade controls enter the home and support a wider range of actions.</p></div></li>
@@ -102,6 +103,10 @@
           <li><div class="repere"><p class="repere-date">07 / 1999—2005</p><h3>The connected age</h3><p>Keyboard, mouse, HUD and chat connect players as well as machines.</p></div></li>
           <li><div class="repere"><p class="repere-date">08 / 2005—Today</p><h3>The body becomes input</h3><p>Motion, touch and VR bring physical gesture closer to on-screen action.</p></div></li>
         </ol>
+        <div class="carrousel-controles" hidden>
+          <button class="carrousel-bouton carrousel-bouton--precedent" type="button" aria-label="Previous landmark"><span aria-hidden="true">←</span></button>
+          <button class="carrousel-bouton carrousel-bouton--suivant" type="button" aria-label="Next landmark"><span aria-hidden="true">→</span></button>
+        </div>
         <a class="lien-fleche" href="frise.html">View the full timeline <span aria-hidden="true">→</span></a>
       </section>
     </article>

@@ -7,6 +7,7 @@
   <meta name="description" content="Manette, clavier-souris, écran tactile, gestes ou réalité virtuelle : notre époque n’a pas choisi une interface unique. Elle les fait coexister.">
   <link rel="alternate" hreflang="en" href="en/article2.html">
   <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/script.js"></script>
 </head>
 <body>
   <a class="lien-evitement" href="#contenu">Aller au contenu</a>
@@ -91,7 +92,7 @@
           <h2 id="titre-carrousel">L’évolution des commandes</h2>
           <p class="mono" aria-hidden="true">← Glissez pour explorer →</p>
         </div>
-        <ol>
+        <ol tabindex="0" aria-label="Repères de la frise">
           <li><div class="repere"><p class="repere-date">01 / 1958</p><h3>Tennis for Two : une expérience interactive en laboratoire</h3><p>Sur un oscilloscope, une balle lumineuse répond à un bouton et une molette. Une interface minimale, mais déjà une véritable boucle entre le geste et l’image.</p></div></li>
           <li><div class="repere"><p class="repere-date">02 / 1972—1976</p><h3>Pong : une règle facile à saisir</h3><p>Tourner, déplacer, renvoyer. Pong démontre qu’une commande comprise en quelques secondes peut suffire à captiver.</p></div></li>
           <li><div class="repere"><p class="repere-date">03 / 1972—1983</p><h3>Du bouton rotatif au joystick</h3><p>Pong, Pac-Man et Pitfall! font évoluer les commandes pendant que le jeu vidéo quitte peu à peu l’arcade pour entrer dans le salon.</p></div></li>
@@ -101,6 +102,10 @@
           <li><div class="repere"><p class="repere-date">07 / 1999—2005</p><h3>L’âge connecté : jouer et communiquer</h3><p>Counter-Strike et Dofus font de l’interface un espace de coordination, de discussion et de vie collective.</p></div></li>
           <li><div class="repere"><p class="repere-date">08 / 2005—Aujourd’hui</p><h3>Le corps devient une commande</h3><p>Mouvement, tactile et réalité virtuelle rapprochent le geste réel de l’action affichée — sans faire disparaître les boutons.</p></div></li>
         </ol>
+        <div class="carrousel-controles" hidden>
+          <button class="carrousel-bouton carrousel-bouton--precedent" type="button" aria-label="Repère précédent"><span aria-hidden="true">←</span></button>
+          <button class="carrousel-bouton carrousel-bouton--suivant" type="button" aria-label="Repère suivant"><span aria-hidden="true">→</span></button>
+        </div>
         <a class="lien-fleche" href="frise.html">Voir la frise complète <span aria-hidden="true">→</span></a>
       </section>
     </article>
