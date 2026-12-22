@@ -7,6 +7,7 @@
   <meta name="description" content="Quatre films de science-fiction qui ont imaginé le futur de nos interfaces : Ready Player One, Tron, eXistenZ et Black Mirror.">
   <link rel="alternate" hreflang="en" href="en/galerie.html">
   <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/script.js"></script>
 </head>
 <body>
   <a class="lien-evitement" href="#contenu">Aller au contenu</a>
@@ -51,7 +52,7 @@
     <ul class="films">
       <li>
         <figure class="film">
-          <img src="img/film-ready-player-one.webp" alt="Affiche de Ready Player One : un adolescent porte un casque de réalité virtuelle" width="1200" height="1800" loading="lazy">
+          <a class="film-lien" href="img/film-ready-player-one.webp"><img src="img/film-ready-player-one.webp" alt="Affiche de Ready Player One : un adolescent porte un casque de réalité virtuelle" width="1200" height="1800" loading="lazy"></a>
           <figcaption>
             <p class="mono">2018</p>
             <h2>Ready Player One</h2>
@@ -61,7 +62,7 @@
       </li>
       <li>
         <figure class="film">
-          <img src="img/film-tron.webp" alt="Image de Tron : des motos lumineuses dans un monde numérique" width="474" height="266" loading="lazy">
+          <a class="film-lien" href="img/film-tron.webp"><img src="img/film-tron.webp" alt="Image de Tron : des motos lumineuses dans un monde numérique" width="474" height="266" loading="lazy"></a>
           <figcaption>
             <p class="mono">1982</p>
             <h2>Tron</h2>
@@ -71,7 +72,7 @@
       </li>
       <li>
         <figure class="film">
-          <img src="img/film-existenz.webp" alt="Affiche du film eXistenZ" width="264" height="360" loading="lazy">
+          <a class="film-lien" href="img/film-existenz.webp"><img src="img/film-existenz.webp" alt="Affiche du film eXistenZ" width="264" height="360" loading="lazy"></a>
           <figcaption>
             <p class="mono">1999</p>
             <h2>eXistenZ</h2>
@@ -81,7 +82,7 @@
       </li>
       <li>
         <figure class="film">
-          <img src="img/film-black-mirror.webp" alt="Affiche de l’épisode Playtest de Black Mirror" width="388" height="582" loading="lazy">
+          <a class="film-lien" href="img/film-black-mirror.webp"><img src="img/film-black-mirror.webp" alt="Affiche de l’épisode Playtest de Black Mirror" width="388" height="582" loading="lazy"></a>
           <figcaption>
             <p class="mono">2016</p>
             <h2>Black Mirror : Playtest</h2>
@@ -90,6 +91,16 @@
         </figure>
       </li>
     </ul>
+
+    <dialog class="visionneuse" aria-label="Visionneuse des affiches">
+      <img class="visionneuse-image" src="" alt="">
+      <p class="visionneuse-legende mono"></p>
+      <div class="visionneuse-boutons">
+        <button class="visionneuse-bouton visionneuse-bouton--precedent" type="button" aria-label="Film précédent"><span aria-hidden="true">←</span></button>
+        <button class="visionneuse-bouton visionneuse-bouton--suivant" type="button" aria-label="Film suivant"><span aria-hidden="true">→</span></button>
+        <button class="visionneuse-bouton visionneuse-bouton--fermer" type="button" aria-label="Fermer la visionneuse"><span aria-hidden="true">×</span></button>
+      </div>
+    </dialog>
   </main>
 
   <footer class="pied">

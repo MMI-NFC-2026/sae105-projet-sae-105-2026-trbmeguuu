@@ -491,6 +491,24 @@ li:nth-child(4n+4) > .repere { background: var(--color-ink); }
   background: linear-gradient(transparent, rgba(17, 16, 24, 0.85));
 }
 .film h2 { margin-block: var(--space-4) var(--space-8); font-weight: 400; font-size: 2rem; line-height: 1; }
+.film-lien { display: block; cursor: zoom-in; }
+.film figcaption { pointer-events: none; } /* un clic sur la légende ouvre aussi l'affiche */
+
+/* Visionneuse : <dialog> ouvert par js/script.js */
+.visionneuse {
+  width: 100%; max-width: 640px; max-height: 100%; padding: var(--space-16);
+  border: 0; color: var(--color-cream); background: var(--color-ink);
+}
+.visionneuse::backdrop { background: rgba(17, 16, 24, 0.85); }
+.visionneuse-image { width: 100%; max-height: 70vh; object-fit: contain; }
+.visionneuse-legende { margin-block: var(--space-16); text-align: center; }
+.visionneuse-boutons { display: flex; justify-content: center; gap: var(--space-8); }
+.visionneuse-bouton {
+  min-width: 48px; min-height: 48px; padding: 0;
+  border: 1px solid var(--color-cream); background: none; color: var(--color-cream);
+  font-family: inherit; font-size: 1.25rem; cursor: pointer;
+}
+.visionneuse-bouton:hover { color: var(--texte); background: var(--color-yellow); }
 
 /* ---------- Écrans plus larges ---------- */
 
