@@ -54,3 +54,9 @@ Au fil du projet, pour chaque section : tes choix, ce que tu as essayé, ce qui 
 - À améliorer : la galerie et la frise restent les pages les plus lourdes à cause des affiches de films et des photos.
 
 ## Le JavaScript
+
+- Un seul fichier, `js/script.js`, sur l’article 2 et la galerie. Sans JavaScript, le site marche quand même.
+- **Carrousel de la frise** : les boutons ← → font défiler d’un repère avec `scrollBy` et `clientWidth` (logique du devoir Carrousel). Ils sont cachés (`hidden`) tant que le script ne tourne pas.
+- **Visionneuse de la galerie** : un clic sur une affiche l’ouvre en entier dans un `<dialog>` (`showModal()`), avec « précédent », « suivant » et « fermer » ; le modulo `%` fait boucler les films. Sans JavaScript, le lien ouvre l’image seule.
+- Boutons avec `aria-label`, fermeture avec Échap, défilement immédiat si l’utilisateur a demandé moins d’animations.
+- Inspiré du projet d’un camarade, adapté à mon site.
